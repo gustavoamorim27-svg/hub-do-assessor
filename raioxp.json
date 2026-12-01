@@ -1,55 +1,89 @@
 {
-  "mes": "2026-11",
-  "titulo": "XP rebaixa a bolsa para neutra e vê o Ibovespa a 200 mil pontos no fim de 2027",
-  "publicado": "2026-11-03",
+  "mes": "2026-12",
+  "titulo": "XP vê espaço para alta da Bolsa no curto prazo, mantém visão neutra para 2027 e eleva o alvo do Ibovespa para 205 mil pontos",
+  "publicado": "2026-12-01",
   "curtos": [
-    "Bolsa rebaixada de compra para neutra depois do tombo de outubro.",
-    "Ibovespa a 200 mil pontos no fim de 2027, cerca de 19% de alta.",
-    "Riscos no radar: fiscal, inflação e juros em alta e economia mais fraca em 2027.",
-    "Top Ações: entram WEGE3, JBSS32 e CXSE3; saem BPAC11 e ROXO34."
+    "O Ibovespa subiu 6,2% em novembro, puxado pelo anúncio de Luiz Carlos Trabuco na Fazenda. Com o Índice de Sentimento XP de volta ao \"pessimismo extremo\", a casa vê espaço para mais alta no curto prazo.",
+    "Para 2027 a visão segue Neutra: inflação e juros em alta, risco de corte de até 15% nas estimativas de lucro e Brasil sem desconto frente aos emergentes.",
+    "O alvo do Ibovespa para o fim de 2027 sobe de 200 mil para 205 mil pontos (cenário otimista de ~241 mil; pessimista de ~152 mil).",
+    "Nas carteiras, mais exposição doméstica (qualidade, pouca dívida e caixa previsível) e menos commodities: Vale sai da Top Ações e Petrobras perde peso."
   ],
   "bullets": [
-    "Bolsa brasileira rebaixada de compra para neutra depois do tombo de outubro: os preços ficaram mais atrativos, mas o cenário macro piorou.",
-    "Ibovespa com preço justo de 200 mil pontos no fim de 2027, cerca de 19% de alta, margem que já não supera com folga a renda fixa.",
-    "Valuation em 8,2x lucros projetados (média histórica de 10x) e prêmio de risco de 4,5%, ainda acima das mínimas de outros períodos de estresse.",
-    "Três riscos no radar: volta da preocupação fiscal, um ciclo de inflação e juros em alta e desaceleração da economia em 2027, com revisão de lucros para baixo.",
-    "Outubro: Ibovespa −10% em reais (−14,2% em dólar), com queda de 13,9% em 26/10, o 3º pior pregão desde 2000. Papel e celulose (+6,9%) e petróleo (+4%) se salvaram; educação (−27,5%), transporte (−24,1%) e bancos (−18,2%) lideraram as perdas.",
-    "Preferência por qualidade (balanço forte, geração de caixa e pouca alavancagem): Sabesp, Rede D'Or, TOTVS, Itaú, Cury, WEG, Embraer e Petrobras.",
-    "Top Ações de novembro: entram WEGE3, JBSS32 e CXSE3; saem BPAC11 e ROXO34. Dividendos: mais CXSE3 e menos B3SA3. Small caps: entram SMTO3 e VTRU3 no lugar de COGN3, VIVA3 e LWSA3.",
-    "Índice de Sentimento XP em 18/100: leitura pessimista, mas ainda longe do nível que historicamente sinaliza compra clara."
+    "Novembro: bolsas globais recuaram (MSCI ACWI −2,9%) com a correção das ações ligadas à IA; a Bolsa brasileira recuperou a queda de outubro (Ibovespa +6,2%; EWZ +2,5%).",
+    "O anúncio de Luiz Carlos Trabuco como ministro da Fazenda foi o principal motor da alta. O Índice de Sentimento XP chegou ao piso e voltou a 21 pontos, ainda em território pessimista, o que costuma abrir espaço para recuperação.",
+    "2027 segue Neutro: o regime \"inflação em alta, juros em alta\" é desafiador para a Bolsa, o PIB projetado é de 0,3% e o consenso de lucros pode cair até 15%.",
+    "O Brasil deixou de negociar com desconto frente aos emergentes, depois da forte queda de tecnologia e da Ásia.",
+    "Alvo-base do Ibovespa para o fim de 2027: 205 mil pontos (antes 200 mil). Otimista ~241 mil; pessimista ~152 mil.",
+    "Gatilho para ficar mais positivo: uma queda sustentável dos juros longos no Brasil.",
+    "Posicionamento: segue a preferência por empresas de alta qualidade e boas pagadoras de dividendos, com um pouco mais de risco nas carteiras e aumento gradual das empresas domésticas.",
+    "Commodities perdem peso: Vale sai da Top Ações e Petrobras tem o peso reduzido.",
+    "Nomes domésticos em destaque no relatório: Rede D'Or (RDOR3), Sabesp (SBSP3), Iguatemi (IGTI11), Banco Pine (PINE4), BTG Pactual (BPAC11) e Caixa Seguridade (CXSE3)."
   ],
   "fontes": [
-    {
-      "nome": "InfoMoney · 03/11/2026",
-      "url": "https://www.infomoney.com.br/mercados/xp-rebaixa-bolsa-para-neutra-apos-tombo-pos-eleicao-e-ve-ibovespa-a-200-mil-pontos-em-2027/"
-    },
-    {
-      "nome": "BPMoney",
-      "url": "https://bpmoney.com.br/mercado/xp-rebaixa-bolsa-neutra-ibovespa-200-mil-2027/"
-    }
+    {"nome": "Raio-XP de dezembro (XP)", "url": "https://conteudos.xpi.com.br/estrategia-acoes/raio-xp-a-volatilidade-da-bolsa-continua-mas-as-perspectivas-melhoram/"},
+    {"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mercados/xp-ve-espaco-para-alta-de-curto-prazo-da-bolsa-e-projeta-ibovespa-a-205-mil-pontos-para-2027/"}
   ],
   "recomendadas": {
-    "mes": "2026-11",
-    "fonte": "Top Ações de outubro (melhorinvestimento.net) com as trocas de novembro (InfoMoney/BPMoney, 03/11/2026)",
+    "mes": "2026-12",
+    "fonte": "Raio-XP de dezembro (01/12/2026) sobre a composição de novembro das carteiras XP. As listas completas de dezembro ainda não estão abertas no site da XP.",
     "carteiras": [
       {
         "nome": "Top Ações",
-        "tickers": [
-          "EMBJ3",
-          "IGTI11",
-          "PETR4",
-          "SBSP3",
-          "AXIA3",
-          "ITUB4",
-          "CURY3",
-          "GGBR4",
-          "PRIO3",
-          "RDOR3",
-          "TOTS3",
-          "VALE3",
-          "WEGE3",
-          "JBSS32",
-          "CXSE3"
+        "status": "Dezembro: Vale saiu e Petrobras perdeu peso. As demais posições vêm de novembro.",
+        "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
+        "tickers": ["EMBJ3","IGTI11","PETR4","SBSP3","AXIA3","ITUB4","CURY3","GGBR4","PRIO3","RDOR3","TOTS3","WEGE3","JBSS32","CXSE3"],
+        "itens": [
+          {"t": "EMBJ3", "nome": "Embraer", "setor": "Bens de Capital"},
+          {"t": "WEGE3", "nome": "WEG", "setor": "Bens de Capital"},
+          {"t": "ITUB4", "nome": "Itaú Unibanco", "setor": "Bancos"},
+          {"t": "CXSE3", "nome": "Caixa Seguridade", "setor": "Seguros"},
+          {"t": "IGTI11", "nome": "Iguatemi", "setor": "Shoppings"},
+          {"t": "CURY3", "nome": "Cury", "setor": "Construção Civil"},
+          {"t": "RDOR3", "nome": "Rede D'Or", "setor": "Saúde"},
+          {"t": "SBSP3", "nome": "Sabesp", "setor": "Saneamento"},
+          {"t": "AXIA3", "nome": "Axia Energia", "setor": "Energia Elétrica"},
+          {"t": "TOTS3", "nome": "Totvs", "setor": "Tecnologia"},
+          {"t": "JBSS32", "nome": "JBS", "setor": "Alimentos", "pagina": "jbss3"},
+          {"t": "PETR4", "nome": "Petrobras", "setor": "Petróleo e Gás", "obs": "peso menor em dezembro"},
+          {"t": "PRIO3", "nome": "PRIO", "setor": "Petróleo e Gás"},
+          {"t": "GGBR4", "nome": "Gerdau", "setor": "Siderurgia"}
+        ],
+        "saiu": [{"t": "VALE3", "nome": "Vale", "setor": "Mineração"}],
+        "destaques": [
+          {"t": "BPAC11", "nome": "BTG Pactual", "setor": "Bancos", "obs": "citado no Raio-XP · entrada a confirmar"},
+          {"t": "PINE4", "nome": "Banco Pine", "setor": "Bancos", "obs": "citado no Raio-XP · entrada a confirmar"}
+        ]
+      },
+      {
+        "nome": "Top Small Caps",
+        "status": "Composição de novembro (12 ações). A de dezembro ainda não saiu no site da XP.",
+        "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
+        "tickers": ["ALUP11","BMOB3","CURY3","ECOR3","ORVR3","VTRU3","SLCE3","TUPY3","BRBI11","DIRR3","PRNR3","SMTO3"],
+        "itens": [
+          {"t": "ALUP11", "nome": "Alupar", "setor": "Energia Elétrica", "peso": 15},
+          {"t": "BMOB3", "nome": "Bemobi", "setor": "Tecnologia", "peso": 10},
+          {"t": "CURY3", "nome": "Cury", "setor": "Construção Civil", "peso": 10},
+          {"t": "ECOR3", "nome": "EcoRodovias", "setor": "Concessões Rodoviárias", "peso": 10},
+          {"t": "ORVR3", "nome": "Orizon", "setor": "Saneamento e Resíduos", "peso": 10},
+          {"t": "VTRU3", "nome": "Vitru", "setor": "Educação", "peso": 10},
+          {"t": "SLCE3", "nome": "SLC Agrícola", "setor": "Agronegócio", "peso": 7.5},
+          {"t": "TUPY3", "nome": "Tupy", "setor": "Bens de Capital", "peso": 7.5},
+          {"t": "BRBI11", "nome": "BR Partners", "setor": "Banco de Investimento", "peso": 5},
+          {"t": "DIRR3", "nome": "Direcional", "setor": "Construção Civil", "peso": 5},
+          {"t": "PRNR3", "nome": "Priner", "setor": "Serviços Industriais", "peso": 5},
+          {"t": "SMTO3", "nome": "São Martinho", "setor": "Açúcar e Etanol", "peso": 5}
+        ]
+      },
+      {
+        "nome": "Top Dividendos",
+        "status": "Parcial: só estas 3 das 11 ações têm composição pública (novembro). A lista completa está no site da XP, área de assessor.",
+        "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
+        "parcial": true,
+        "tickers": ["PETR4","CXSE3","B3SA3"],
+        "itens": [
+          {"t": "PETR4", "nome": "Petrobras", "setor": "Petróleo e Gás", "peso": 15},
+          {"t": "CXSE3", "nome": "Caixa Seguridade", "setor": "Seguros", "peso": 10},
+          {"t": "B3SA3", "nome": "B3", "setor": "Serviços Financeiros", "peso": 7.5}
         ]
       }
     ]

@@ -20,8 +20,14 @@
     "Nomes domésticos em destaque no relatório: Rede D'Or (RDOR3), Sabesp (SBSP3), Iguatemi (IGTI11), Banco Pine (PINE4), BTG Pactual (BPAC11) e Caixa Seguridade (CXSE3)."
   ],
   "fontes": [
-    {"nome": "Raio-XP de dezembro (XP)", "url": "https://conteudos.xpi.com.br/estrategia-acoes/raio-xp-a-volatilidade-da-bolsa-continua-mas-as-perspectivas-melhoram/"},
-    {"nome": "InfoMoney", "url": "https://www.infomoney.com.br/mercados/xp-ve-espaco-para-alta-de-curto-prazo-da-bolsa-e-projeta-ibovespa-a-205-mil-pontos-para-2027/"}
+    {
+      "nome": "Raio-XP de dezembro (XP)",
+      "url": "https://conteudos.xpi.com.br/estrategia-acoes/raio-xp-a-volatilidade-da-bolsa-continua-mas-as-perspectivas-melhoram/"
+    },
+    {
+      "nome": "InfoMoney",
+      "url": "https://www.infomoney.com.br/mercados/xp-ve-espaco-para-alta-de-curto-prazo-da-bolsa-e-projeta-ibovespa-a-205-mil-pontos-para-2027/"
+    }
   ],
   "recomendadas": {
     "mes": "2026-12",
@@ -31,59 +37,262 @@
         "nome": "Top Ações",
         "status": "Dezembro: Vale saiu e Petrobras perdeu peso. As demais posições vêm de novembro.",
         "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
-        "tickers": ["EMBJ3","IGTI11","PETR4","SBSP3","AXIA3","ITUB4","CURY3","GGBR4","PRIO3","RDOR3","TOTS3","WEGE3","JBSS32","CXSE3"],
-        "itens": [
-          {"t": "EMBJ3", "nome": "Embraer", "setor": "Bens de Capital"},
-          {"t": "WEGE3", "nome": "WEG", "setor": "Bens de Capital"},
-          {"t": "ITUB4", "nome": "Itaú Unibanco", "setor": "Bancos"},
-          {"t": "CXSE3", "nome": "Caixa Seguridade", "setor": "Seguros"},
-          {"t": "IGTI11", "nome": "Iguatemi", "setor": "Shoppings"},
-          {"t": "CURY3", "nome": "Cury", "setor": "Construção Civil"},
-          {"t": "RDOR3", "nome": "Rede D'Or", "setor": "Saúde"},
-          {"t": "SBSP3", "nome": "Sabesp", "setor": "Saneamento"},
-          {"t": "AXIA3", "nome": "Axia Energia", "setor": "Energia Elétrica"},
-          {"t": "TOTS3", "nome": "Totvs", "setor": "Tecnologia"},
-          {"t": "JBSS32", "nome": "JBS", "setor": "Alimentos", "pagina": "jbss3"},
-          {"t": "PETR4", "nome": "Petrobras", "setor": "Petróleo e Gás", "obs": "peso menor em dezembro"},
-          {"t": "PRIO3", "nome": "PRIO", "setor": "Petróleo e Gás"},
-          {"t": "GGBR4", "nome": "Gerdau", "setor": "Siderurgia"}
+        "tickers": [
+          "EMBJ3",
+          "IGTI11",
+          "PETR4",
+          "SBSP3",
+          "AXIA3",
+          "ITUB4",
+          "CURY3",
+          "GGBR4",
+          "PRIO3",
+          "RDOR3",
+          "TOTS3",
+          "WEGE3",
+          "JBSS32",
+          "CXSE3"
         ],
-        "saiu": [{"t": "VALE3", "nome": "Vale", "setor": "Mineração"}],
+        "itens": [
+          {
+            "t": "EMBJ3",
+            "nome": "Embraer",
+            "setor": "Bens de Capital"
+          },
+          {
+            "t": "WEGE3",
+            "nome": "WEG",
+            "setor": "Bens de Capital"
+          },
+          {
+            "t": "ITUB4",
+            "nome": "Itaú Unibanco",
+            "setor": "Bancos"
+          },
+          {
+            "t": "CXSE3",
+            "nome": "Caixa Seguridade",
+            "setor": "Seguros"
+          },
+          {
+            "t": "IGTI11",
+            "nome": "Iguatemi",
+            "setor": "Shoppings"
+          },
+          {
+            "t": "CURY3",
+            "nome": "Cury",
+            "setor": "Construção Civil"
+          },
+          {
+            "t": "RDOR3",
+            "nome": "Rede D'Or",
+            "setor": "Saúde"
+          },
+          {
+            "t": "SBSP3",
+            "nome": "Sabesp",
+            "setor": "Saneamento"
+          },
+          {
+            "t": "AXIA3",
+            "nome": "Axia Energia",
+            "setor": "Energia Elétrica"
+          },
+          {
+            "t": "TOTS3",
+            "nome": "Totvs",
+            "setor": "Tecnologia"
+          },
+          {
+            "t": "JBSS32",
+            "nome": "JBS",
+            "setor": "Alimentos",
+            "pagina": "jbss3"
+          },
+          {
+            "t": "PETR4",
+            "nome": "Petrobras",
+            "setor": "Petróleo e Gás",
+            "obs": "peso menor em dezembro"
+          },
+          {
+            "t": "PRIO3",
+            "nome": "PRIO",
+            "setor": "Petróleo e Gás"
+          },
+          {
+            "t": "GGBR4",
+            "nome": "Gerdau",
+            "setor": "Siderurgia"
+          }
+        ],
+        "saiu": [
+          {
+            "t": "VALE3",
+            "nome": "Vale",
+            "setor": "Mineração"
+          }
+        ],
         "destaques": [
-          {"t": "BPAC11", "nome": "BTG Pactual", "setor": "Bancos", "obs": "citado no Raio-XP · entrada a confirmar"},
-          {"t": "PINE4", "nome": "Banco Pine", "setor": "Bancos", "obs": "citado no Raio-XP · entrada a confirmar"}
+          {
+            "t": "BPAC11",
+            "nome": "BTG Pactual",
+            "setor": "Bancos",
+            "obs": "citado no Raio-XP · entrada a confirmar"
+          },
+          {
+            "t": "PINE4",
+            "nome": "Banco Pine",
+            "setor": "Bancos",
+            "obs": "citado no Raio-XP · entrada a confirmar"
+          }
         ]
       },
       {
         "nome": "Top Small Caps",
         "status": "Composição de novembro (12 ações). A de dezembro ainda não saiu no site da XP.",
         "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
-        "tickers": ["ALUP11","BMOB3","CURY3","ECOR3","ORVR3","VTRU3","SLCE3","TUPY3","BRBI11","DIRR3","PRNR3","SMTO3"],
+        "tickers": [
+          "ALUP11",
+          "BMOB3",
+          "CURY3",
+          "ECOR3",
+          "ORVR3",
+          "VTRU3",
+          "SLCE3",
+          "TUPY3",
+          "BRBI11",
+          "DIRR3",
+          "PRNR3",
+          "SMTO3"
+        ],
         "itens": [
-          {"t": "ALUP11", "nome": "Alupar", "setor": "Energia Elétrica", "peso": 15},
-          {"t": "BMOB3", "nome": "Bemobi", "setor": "Tecnologia", "peso": 10},
-          {"t": "CURY3", "nome": "Cury", "setor": "Construção Civil", "peso": 10},
-          {"t": "ECOR3", "nome": "EcoRodovias", "setor": "Concessões Rodoviárias", "peso": 10},
-          {"t": "ORVR3", "nome": "Orizon", "setor": "Saneamento e Resíduos", "peso": 10},
-          {"t": "VTRU3", "nome": "Vitru", "setor": "Educação", "peso": 10},
-          {"t": "SLCE3", "nome": "SLC Agrícola", "setor": "Agronegócio", "peso": 7.5},
-          {"t": "TUPY3", "nome": "Tupy", "setor": "Bens de Capital", "peso": 7.5},
-          {"t": "BRBI11", "nome": "BR Partners", "setor": "Banco de Investimento", "peso": 5},
-          {"t": "DIRR3", "nome": "Direcional", "setor": "Construção Civil", "peso": 5},
-          {"t": "PRNR3", "nome": "Priner", "setor": "Serviços Industriais", "peso": 5},
-          {"t": "SMTO3", "nome": "São Martinho", "setor": "Açúcar e Etanol", "peso": 5}
+          {
+            "t": "ALUP11",
+            "nome": "Alupar",
+            "setor": "Energia Elétrica",
+            "peso": 15
+          },
+          {
+            "t": "BMOB3",
+            "nome": "Bemobi",
+            "setor": "Tecnologia",
+            "peso": 10
+          },
+          {
+            "t": "CURY3",
+            "nome": "Cury",
+            "setor": "Construção Civil",
+            "peso": 10
+          },
+          {
+            "t": "ECOR3",
+            "nome": "EcoRodovias",
+            "setor": "Concessões Rodoviárias",
+            "peso": 10
+          },
+          {
+            "t": "ORVR3",
+            "nome": "Orizon",
+            "setor": "Saneamento e Resíduos",
+            "peso": 10
+          },
+          {
+            "t": "VTRU3",
+            "nome": "Vitru",
+            "setor": "Educação",
+            "peso": 10
+          },
+          {
+            "t": "SLCE3",
+            "nome": "SLC Agrícola",
+            "setor": "Agronegócio",
+            "peso": 7.5
+          },
+          {
+            "t": "TUPY3",
+            "nome": "Tupy",
+            "setor": "Bens de Capital",
+            "peso": 7.5
+          },
+          {
+            "t": "BRBI11",
+            "nome": "BR Partners",
+            "setor": "Banco de Investimento",
+            "peso": 5
+          },
+          {
+            "t": "DIRR3",
+            "nome": "Direcional",
+            "setor": "Construção Civil",
+            "peso": 5
+          },
+          {
+            "t": "PRNR3",
+            "nome": "Priner",
+            "setor": "Serviços Industriais",
+            "peso": 5
+          },
+          {
+            "t": "SMTO3",
+            "nome": "São Martinho",
+            "setor": "Açúcar e Etanol",
+            "peso": 5
+          }
         ]
       },
       {
         "nome": "Top Dividendos",
-        "status": "Parcial: só estas 3 das 11 ações têm composição pública (novembro). A lista completa está no site da XP, área de assessor.",
+        "status": "Parcial: 6 das 11 ações (60% da carteira de novembro) estão confirmadas em fontes públicas. As outras 5 só aparecem na área logada da XP.",
         "url": "https://conteudos.xpi.com.br/acoes/carteiras/",
         "parcial": true,
-        "tickers": ["PETR4","CXSE3","B3SA3"],
+        "tickers": [
+          "PETR4",
+          "CXSE3",
+          "ALOS3",
+          "ITUB4",
+          "B3SA3",
+          "VALE3"
+        ],
         "itens": [
-          {"t": "PETR4", "nome": "Petrobras", "setor": "Petróleo e Gás", "peso": 15},
-          {"t": "CXSE3", "nome": "Caixa Seguridade", "setor": "Seguros", "peso": 10},
-          {"t": "B3SA3", "nome": "B3", "setor": "Serviços Financeiros", "peso": 7.5}
+          {
+            "t": "PETR4",
+            "nome": "Petrobras",
+            "setor": "Petróleo e Gás",
+            "peso": 15
+          },
+          {
+            "t": "CXSE3",
+            "nome": "Caixa Seguridade",
+            "setor": "Seguros",
+            "peso": 10
+          },
+          {
+            "t": "ALOS3",
+            "nome": "Allos",
+            "setor": "Shoppings",
+            "peso": 10
+          },
+          {
+            "t": "ITUB4",
+            "nome": "Itaú Unibanco",
+            "setor": "Bancos",
+            "peso": 10
+          },
+          {
+            "t": "B3SA3",
+            "nome": "B3",
+            "setor": "Serviços Financeiros",
+            "peso": 7.5
+          },
+          {
+            "t": "VALE3",
+            "nome": "Vale",
+            "setor": "Mineração",
+            "peso": 7.5,
+            "obs": "saiu da Top Ações em dezembro; confirmar aqui"
+          }
         ]
       }
     ]

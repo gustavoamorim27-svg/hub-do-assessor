@@ -1,0 +1,55 @@
+# Fundos de previdência (CVM) e indicadores mensais (CDI, IPCA, poupança, dólar, Ibovespa, IFIX, S&P 500)
+# para o Comparador de previdências e a projeção do Montar carteira.
+# Roda uma vez por dia. O resultado vai num pacote (prev.tar.gz) anexado à versão "dados-prev" do
+# repositório, e não em commits, para o histórico do git não crescer todo dia. A rotina "Publicar Hub
+# e Radar" baixa o pacote e o põe em /prev no site.
+name: Previdência e indicadores
+
+on:
+  schedule:
+    - cron: '40 9 * * *'   # 6h40 de Brasília (a CVM atualiza o informe diário de madrugada)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: previdencia
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Pacote anterior (para não reler o histórico)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p prev_ant
+          if gh release download dados-prev --repo "$GITHUB_REPOSITORY" --pattern prev.tar.gz --dir /tmp; then
+            tar xzf /tmp/prev.tar.gz -C prev_ant && echo "pacote anterior carregado"
+          else
+            echo "primeira coleta: lê o histórico desde 2016"
+          fi
+
+      - name: Coletar
+        run: python prev_coletar.py prev_ant
+
+      - name: Publicar o pacote
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tar czf prev.tar.gz -C prev .
+          ls -la prev.tar.gz
+          gh release view dados-prev --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create dados-prev --repo "$GITHUB_REPOSITORY" --title "Dados de previdência e indicadores" \
+              --notes "Pacote gerado todo dia pela rotina Previdência e indicadores. Não apagar." --latest=false
+          gh release upload dados-prev prev.tar.gz --repo "$GITHUB_REPOSITORY" --clobber
+          gh workflow run publicar.yml --repo "$GITHUB_REPOSITORY" --ref main && echo "publicação disparada"

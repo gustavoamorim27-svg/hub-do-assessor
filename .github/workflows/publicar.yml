@@ -89,10 +89,19 @@ jobs:
             if [ ! -s ${f}.json ] && grep -q '"em"' ${f}_anterior.json; then cp ${f}_anterior.json ${f}.json; fi
           done
 
+      - name: Dados de previdência e indicadores (pacote da rotina diária)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download dados-prev --repo "$GITHUB_REPOSITORY" --pattern prev.tar.gz --dir /tmp \
+            && mkdir -p prev && tar xzf /tmp/prev.tar.gz -C prev && ls prev | head \
+            || echo "sem pacote de previdência ainda"
+
       - name: Montar o site
         run: |
           mkdir -p _site
-          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'radar_coletar.py' --exclude 'mercado_coletar.py' --exclude 'mercado_vivo.py' --exclude 'mercado_anterior.json' --exclude 'fiis_coletar.py' --exclude 'acoes_coletar.py' --exclude '*_anterior.json' --exclude '*.zip' ./ _site/
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'radar_coletar.py' --exclude 'mercado_coletar.py' --exclude 'mercado_vivo.py' --exclude 'mercado_anterior.json' --exclude 'fiis_coletar.py' --exclude 'acoes_coletar.py' --exclude 'prev_coletar.py' --exclude 'prev_ant' --exclude '*_anterior.json' --exclude '*.zip' ./ _site/
           ls -la _site
 
       - uses: actions/configure-pages@v5

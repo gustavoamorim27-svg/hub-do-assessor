@@ -275,9 +275,10 @@ def indicadores():
                 v[idx[d[:7]]] = x
         ser[nome] = v
     pou = vazio()
-    for d, x in sgs(195):  # depósitos antigos: aniversário no dia 1
-        if d.endswith('-01') and d[:7] in idx:
-            pou[idx[d[:7]]] = x
+    for cod in (25, 195):  # séries de aniversário (rentabilidade do dia 1 ao dia 1 do mês seguinte)
+        for d, x in sgs(cod):
+            if d.endswith('-01') and d[:7] in idx and pou[idx[d[:7]]] is None:
+                pou[idx[d[:7]]] = x
     for d, x in sgs(7828, '01/01/2012'):  # regra nova (mensal, a partir de mai/2012)
         if d[:7] in idx:
             pou[idx[d[:7]]] = x
@@ -309,7 +310,7 @@ def indicadores():
         'meses': meses,
         'tipo': {'cdi': 'taxa', 'ipca': 'taxa', 'poup': 'taxa', 'dolar': 'nivel', 'ibov': 'nivel', 'ifix': 'nivel', 'sp500': 'nivel'},
         'series': ser,
-        'fontes': 'SGS/BCB (CDI 4391, IPCA 433, poupança 195/7828, dólar 3695), B3 (Ibovespa, IFIX), Yahoo/Stooq (S&P 500)',
+        'fontes': 'SGS/BCB (CDI 4391, IPCA 433, poupança 25/195/7828, dólar 3695), B3 (Ibovespa, IFIX), Yahoo/Stooq (S&P 500)',
     }
 
 

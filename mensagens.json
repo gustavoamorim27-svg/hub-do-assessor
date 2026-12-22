@@ -1,0 +1,139 @@
+{
+  "geradoEm": "2026-12-22T08:30:00-03:00",
+  "autor": "Claude",
+  "fonte": { "titulo": "Em semana mais curta, PCE nos EUA e IPCA-15 no Brasil concentram atenções", "data": "21/12/2026", "url": "https://conteudos.xpi.com.br/morning-call/em-semana-mais-curta-pce-nos-eua-e-ipca-15-no-brasil-concentram-atencoes/" },
+  "mensagens": [
+    {
+      "id": "carteira",
+      "texto": "Olá{, nome}! Tudo bem?\n\nPassando para te atualizar antes do Natal. A semana é mais curta e o mercado está de olho em duas coisas: a inflação americana (PCE) e a prévia da nossa inflação, o IPCA-15 de dezembro — a XP projeta alta de 0,72% no mês, o que levaria a inflação em 12 meses para perto de 5,1%.\n\nO Ibovespa fechou a semana praticamente estável, aos 165 mil pontos, e o dólar caiu para cerca de R$ 5,66. Os juros futuros seguem altos, com a Selic em 13,75% ao ano.\n\nNa prática, para a sua carteira: juros altos e inflação subindo reforçam o valor de ter uma parte protegida da inflação e taxas boas travadas para os próximos anos.\n\nQue tal 20 minutos nesta semana para revisarmos a sua carteira e já deixarmos 2027 encaminhado?",
+      "img": {
+        "eyebrow": "Acompanhamento de carteira",
+        "sup": "Semana de Natal no mercado",
+        "titulo": "Inflação no radar e juros altos: o que isso muda na sua carteira",
+        "cards": [
+          { "k": "Selic", "v": "13,75%", "s": "ao ano" },
+          { "k": "IPCA-15 de dezembro", "v": "0,72%", "s": "projeção XP · 12 meses perto de 5,1%", "dest": true },
+          { "k": "Ibovespa", "v": "165.061", "s": "estável na semana (-0,1%)" }
+        ],
+        "lab": "O que isso muda na sua carteira",
+        "pontos": [
+          { "t": "Inflação subindo", "d": "Títulos atrelados ao IPCA protegem o poder de compra, com juro real perto de 7% ao ano nas NTN-Bs." },
+          { "t": "Juros altos", "d": "Bom momento para travar taxas longas em prefixados e inflação." },
+          { "t": "Bolsa de lado", "d": "Ibovespa estável na semana; disciplina e diversificação seguem valendo." }
+        ],
+        "box": { "k": "Próximo passo", "v": "Revisão da carteira para 2027", "s": "20 minutos nesta semana" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 (Ibovespa, câmbio, NTN-B e projeção do IPCA-15) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
+      }
+    },
+    {
+      "id": "boasvindas",
+      "texto": "Olá{, nome}! Seja muito bem-vindo(a) à Rico — fico muito feliz em ter você comigo.\n\nA partir de agora eu acompanho a sua carteira de perto e te mando, sem complicação, o que for importante do mercado.\n\nPara você já chegar por dentro: a Selic está em 13,75% ao ano e os títulos de inflação (NTN-B) pagam perto de 7% acima do IPCA. É um cenário em que dá para fazer o dinheiro trabalhar bem e com segurança — escolhendo bem o prazo e o tipo de cada investimento.\n\nNos próximos dias te envio uma proposta de carteira pensada para os seus objetivos. Qualquer dúvida, é só me chamar por aqui!",
+      "img": {
+        "eyebrow": "Boas-vindas",
+        "sup": "Seja bem-vindo(a) à Rico",
+        "titulo": "Seu dinheiro trabalhando, com acompanhamento de perto",
+        "cards": [
+          { "k": "Selic", "v": "13,75%", "s": "ao ano" },
+          { "k": "Juro real na NTN-B", "v": "~7%", "s": "acima da inflação (B29 a 6,99%)", "dest": true },
+          { "k": "Dólar", "v": "R$ 5,66", "s": "-0,3% no dia" }
+        ],
+        "lab": "Como vamos trabalhar juntos",
+        "pontos": [
+          { "t": "Conversa sobre objetivos", "d": "Entender prazos, metas e como você encara o risco." },
+          { "t": "Carteira sob medida", "d": "Renda fixa, fundos, FIIs, ações e dólar na dose do seu perfil." },
+          { "t": "Acompanhamento", "d": "Atualizações do mercado e revisões periódicas da carteira." }
+        ],
+        "box": { "k": "Próximo passo", "v": "Proposta de carteira para você", "s": "enviada nos próximos dias" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 · taxas de mercado variam diariamente · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+      }
+    },
+    {
+      "id": "fundos",
+      "texto": "Olá{, nome}! Uma atualização rápida sobre fundos.\n\nOs juros futuros fecharam a semana praticamente estáveis, com o DI jan/31 em 13,74% e as NTN-Bs pagando perto de 7% acima da inflação. Com a inflação voltando a subir no fim do ano, fundos de renda fixa atrelados ao IPCA e fundos de debêntures incentivadas (isentos de IR para pessoa física) ganham ainda mais sentido.\n\nO crédito privado também segue ativo: o noticiário da semana trouxe leilões e financiamentos de infraestrutura (rodovias, gás e energia), que são justamente a base dos fundos incentivados.\n\nPosso te mostrar 2 ou 3 fundos que fazem sentido para o seu perfil?",
+      "img": {
+        "eyebrow": "Fundos de investimento",
+        "sup": "Renda fixa com gestão profissional",
+        "titulo": "Juros altos e inflação subindo: onde os fundos entram",
+        "cards": [
+          { "k": "DI jan/31", "v": "13,74%", "s": "-3 bps no dia" },
+          { "k": "NTN-B 2035", "v": "IPCA + 7,42%", "s": "juro real de longo prazo", "dest": true },
+          { "k": "Selic", "v": "13,75%", "s": "ao ano" }
+        ],
+        "lab": "Onde os fundos entram",
+        "pontos": [
+          { "t": "Inflação", "d": "Fundos de renda fixa atrelados ao IPCA protegem o poder de compra." },
+          { "t": "Incentivados", "d": "Fundos de debêntures de infraestrutura, isentos de IR para pessoa física." },
+          { "t": "Crédito privado", "d": "Retorno acima do CDI com diversificação entre emissores e gestão profissional." }
+        ],
+        "box": { "k": "Próximo passo", "v": "2 ou 3 fundos para o seu perfil", "s": "numa conversa rápida" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 (DI e NTN-B no fechamento de 18/12) · isenção de IR conforme regras vigentes para pessoa física · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+      }
+    },
+    {
+      "id": "fiis",
+      "texto": "Olá{, nome}! Atualização rápida sobre fundos imobiliários.\n\nO IFIX caiu 1,08% na semana passada (terceira semana seguida de queda), puxado pelos fundos de recebíveis, por causa da nova tributação de CRIs e LCIs. A leitura da XP é que o impacto deve ser limitado e gradual, já que o estoque atual foi preservado — e que a queda recente dos fundos high grade abriu oportunidades, principalmente nos mais expostos à inflação.\n\nDo lado dos imóveis, os FIIs compraram um volume recorde de R$ 32,2 bilhões em 2026, com galpões logísticos em falta.\n\nQuer que eu olhe os FIIs da sua carteira e te mostre como estão os rendimentos e onde há desconto?",
+      "img": {
+        "eyebrow": "Fundos imobiliários",
+        "sup": "Por que os FIIs oscilaram",
+        "titulo": "IFIX em queda, oportunidades nos fundos de qualidade",
+        "cards": [
+          { "k": "IFIX na semana", "v": "-1,08%", "s": "3ª semana de queda · 3.468 pts" },
+          { "k": "Recebíveis", "v": "-1,00%", "s": "efeito da nova tributação de CRI/LCI" },
+          { "k": "Compras de imóveis em 2026", "v": "R$ 32,2 bi", "s": "recorde · galpões em falta", "dest": true }
+        ],
+        "lab": "O que acompanhar",
+        "pontos": [
+          { "t": "Tributação de CRI e LCI", "d": "Estoque atual preservado: impacto limitado e gradual nos fundos de recebíveis." },
+          { "t": "High grade com desconto", "d": "A queda recente abriu oportunidades, sobretudo nos fundos ligados à inflação." },
+          { "t": "Logística aquecida", "d": "Demanda forte por galpões sustenta a renda dos fundos de tijolo." }
+        ],
+        "box": { "k": "Próximo passo", "v": "Revisão dos FIIs da sua carteira", "s": "rendimentos, desconto e diversificação" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 (IFIX e segmentos na semana encerrada em 18/12; compras de imóveis via InfoMoney) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+      }
+    },
+    {
+      "id": "acoes",
+      "texto": "Olá{, nome}! Como anda a bolsa:\n\nO Ibovespa fechou a semana praticamente estável (-0,1%), aos 165 mil pontos — em dólares, subiu 1,5%, com a valorização do real. Os destaques foram Assaí (+15,9%, após aprovar JCP e aumento de capital) e, do lado negativo, MRV (-7,7%).\n\nNo research da XP, duas reiterações de compra: PRIO, principal escolha da casa entre as ações cobertas para 2027, e TOTVS, com preço-alvo de R$ 42,60 (potencial de 34%).\n\nSe quiser, te mostro como essas ações se encaixam no seu perfil e na sua carteira.",
+      "img": {
+        "eyebrow": "Ações e bolsa",
+        "sup": "O que mexeu com a bolsa",
+        "titulo": "Bolsa de lado, research da XP com teses claras para 2027",
+        "cards": [
+          { "k": "Ibovespa", "v": "165.061", "s": "-0,1% na semana · +1,5% em dólar" },
+          { "k": "Destaque da semana", "v": "ASAI3 +15,9%", "s": "JCP e aumento de capital", "dest": true },
+          { "k": "Pior da semana", "v": "MRVE3 -7,7%", "s": "ritmo de desalavancagem" }
+        ],
+        "lab": "Research da XP",
+        "pontos": [
+          { "t": "PRIO (PRIO3)", "d": "Compra reiterada; principal escolha da XP para 2027, preço-alvo de R$ 76." },
+          { "t": "TOTVS (TOTS3)", "d": "Compra reiterada; preço-alvo de R$ 42,60 para o fim de 2027 (potencial de 34%)." },
+          { "t": "Longo prazo", "d": "Oscilações fazem parte; o resultado vem com tempo e diversificação." }
+        ],
+        "box": { "k": "Próximo passo", "v": "Ações que combinam com o seu perfil", "s": "numa conversa rápida" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 (Ibovespa e destaques da semana; relatórios de PRIO e TOTVS do Research XP) · preços-alvo são estimativas, não garantia · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+      }
+    },
+    {
+      "id": "dolar",
+      "texto": "Olá{, nome}! O dólar está em cerca de R$ 5,66 — o real se valorizou 1,4% na semana passada.\n\nMomentos de dólar mais baixo são bons para montar a parte internacional da carteira. Uma prática que recomendo é manter cerca de 15% do patrimônio em ativos dolarizados: protege contra a desvalorização do real e dá acesso às maiores empresas do mundo, como as de tecnologia que puxaram as bolsas americanas na semana.\n\nHoje, quanto do seu patrimônio está em dólar? Vamos marcar uma conversa rápida para eu te mostrar como chegar nos 15%, sem precisar abrir conta fora do Brasil?",
+      "img": {
+        "eyebrow": "Dólar e proteção",
+        "sup": "Real mais forte, boa hora para dolarizar",
+        "titulo": "15% do patrimônio em dólar",
+        "cards": [
+          { "k": "Dólar hoje", "v": "R$ 5,66", "s": "real +1,4% na semana" },
+          { "k": "Bolsas americanas", "v": "em alta", "s": "puxadas pela tecnologia" },
+          { "k": "Sugestão", "v": "15%", "s": "do patrimônio dolarizado", "dest": true }
+        ],
+        "lab": "Por que ter uma parte em dólar",
+        "pontos": [
+          { "t": "Proteção", "d": "Quando o real perde valor, a parte em dólar segura o patrimônio." },
+          { "t": "Dólar mais barato", "d": "Comprar em momentos de real forte reduz o custo de entrada." },
+          { "t": "Simples", "d": "Fundos e ativos internacionais aqui pela Rico, sem abrir conta lá fora." }
+        ],
+        "box": { "k": "Próximo passo", "v": "Quanto da sua carteira está em dólar?", "s": "20 minutos para montar a sua parte em 15%" },
+        "rodape": "Fonte: Morning Call XP de 21/12/2026 (câmbio e mercados globais) · investimentos no exterior têm risco cambial · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+      }
+    }
+  ]
+}

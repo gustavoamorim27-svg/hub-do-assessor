@@ -19,6 +19,33 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, 'acoes.json')
 LIQ_MIN = 300000   # R$/dia (média de 2 meses)
 
+# Notícias dos Gráficos: o que mexe com cada ativo (o Hub casa o tema com o setor da empresa) e as ações
+# americanas da lista. Ficam em acoes_noticias.json, junto com as dos tickers; tema começa com "#".
+BUSCAS = {
+    '#juros': '(Selic OR Copom OR "juros futuros" OR IPCA) when:6d',
+    '#cambio': '("dólar hoje" OR "dólar fecha" OR "dólar sobe" OR "dólar cai") when:5d',
+    '#fed': '(Fed OR Treasuries OR "juros dos EUA") when:6d',
+    '#petroleo': '(petróleo Brent OR Opep) when:6d',
+    '#minerio': '("minério de ferro" OR siderurgia aço) when:8d',
+    '#celulose': 'celulose preço when:30d',
+    '#consumo': '(varejo vendas OR "confiança do consumidor" OR desemprego IBGE) when:15d',
+    '#bancos': '(inadimplência OR "mercado de crédito" OR bancos crédito) when:12d',
+    '#construcao': '("crédito imobiliário" OR "Minha Casa Minha Vida" OR construtoras) when:15d',
+    '#energia': '(Aneel OR "energia elétrica" tarifa OR saneamento) when:10d',
+    '#fiis': '(IFIX OR "fundos imobiliários") when:7d',
+    '#agro': '(soja preço OR "carne bovina" exportação OR frigoríficos) when:10d',
+    '#tech': '(Nasdaq OR semicondutores OR "inteligência artificial" ações) when:6d',
+    '#ouro': '(ouro onça preço) when:7d',
+    '#cripto': '(bitcoin) when:4d',
+    '#bolsa': '(Ibovespa) when:4d',
+    '#eua': '("Wall Street" OR "S&P 500" OR "Dow Jones") when:4d',
+    'AAPL': '"Apple" ações when:20d', 'MSFT': '"Microsoft" ações when:20d', 'NVDA': '"Nvidia" when:10d',
+    'AMZN': '"Amazon" ações when:20d', 'GOOGL': '"Alphabet" OR "Google" ações when:20d', 'META': '"Meta" ações Zuckerberg when:30d',
+    'TSLA': '"Tesla" ações when:20d', 'AVGO': '"Broadcom" when:30d', 'BRK-B': '"Berkshire Hathaway" when:30d',
+    'JPM': '"JPMorgan" when:15d', 'LLY': '"Eli Lilly" when:30d', 'V': '"Visa" ações cartões when:45d',
+    'NFLX': '"Netflix" ações when:30d', 'AMD': '"AMD" ações when:30d', 'PLTR': '"Palantir" when:30d',
+}
+
 
 def fundamentus():
     pag = baixar('https://www.fundamentus.com.br/resultado.php').decode('latin-1', 'replace')
@@ -51,9 +78,9 @@ def main():
             if datetime.now(BRT) - datetime.fromisoformat(em) < timedelta(hours=6) and len(ant.get('acoes') or []) > 100:
                 json.dump(ant, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
                 print('acoes.json recente (%s): mantido' % em)
-                if noticias_velhas(sys.argv[2] if len(sys.argv) > 2 else None):
+                if noticias_velhas(sys.argv[2] if len(sys.argv) > 2 else None, '#juros'):
                     coletar_noticias([x['t'] for x in ant['acoes'][:150]], os.path.join(AQUI, 'acoes_noticias.json'),
-                                     sys.argv[2] if len(sys.argv) > 2 else None)
+                                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS)
                 return
         except Exception:  # noqa: BLE001
             pass
@@ -78,7 +105,7 @@ def main():
     json.dump(out, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('acoes.json: %d ações, %d com dados do Yahoo' % (len(lista), sum(1 for a in lista if a.get('nome'))))
     coletar_noticias([a['t'] for a in lista[:150]], os.path.join(AQUI, 'acoes_noticias.json'),
-                     sys.argv[2] if len(sys.argv) > 2 else None)
+                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS)
 
 
 if __name__ == '__main__':

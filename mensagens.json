@@ -1,299 +1,299 @@
 {
-  "geradoEm": "2026-12-22T09:00:00-03:00",
-  "autor": "Claude",
-  "fonte": {
-    "titulo": "Em semana mais curta, PCE nos EUA e IPCA-15 no Brasil concentram atenções",
-    "data": "21/12/2026",
-    "url": "https://conteudos.xpi.com.br/morning-call/em-semana-mais-curta-pce-nos-eua-e-ipca-15-no-brasil-concentram-atencoes/"
+ "geradoEm": "2026-12-24T11:30:00-03:00",
+ "autor": "Claude",
+ "fonte": {
+  "titulo": "Nova equipe econômica e IPCA-15 acima do teto da meta",
+  "data": "24/12/2026",
+  "url": "https://conteudos.xpi.com.br/morning-call/nova-equipe-economica-e-ipca-15-acima-do-teto-da-meta/"
+ },
+ "mensagens": [
+  {
+   "id": "carteira",
+   "texto": "Olá{, nome}! Tudo bem?\n\nPassando para te contar como o mercado fechou a semana do Natal. A prévia da inflação de dezembro (IPCA-15) veio em 0,67% e fechou o ano em 5,08%, acima do teto da meta. Com isso, a XP espera a Selic parada em 13,75% nas próximas reuniões, com cortes só a partir de junho de 2027.\n\nA bolsa subiu 1,2% na semana, para perto de 167 mil pontos, e o dólar está em R$ 5,65.\n\nPara a sua carteira, isso significa duas coisas: a renda fixa deve continuar pagando bem por mais alguns meses, e vale ter uma parte protegida da inflação.\n\nQue tal 20 minutos na próxima semana para revisarmos a carteira e começarmos 2027 com tudo no lugar?",
+   "img": {
+    "eyebrow": "Acompanhamento de carteira",
+    "sup": "Como o mercado fechou a semana do Natal",
+    "titulo": "Inflação acima da meta e juros altos por mais tempo",
+    "cards": [
+     {
+      "k": "Selic",
+      "v": "13,75%",
+      "s": "XP espera cortes a partir de jun/27"
+     },
+     {
+      "k": "IPCA-15 em 12 meses",
+      "v": "5,08%",
+      "s": "0,67% em dezembro · acima do teto da meta",
+      "dest": true
+     },
+     {
+      "k": "Ibovespa na semana",
+      "v": "+1,2%",
+      "s": "166.987 pontos"
+     }
+    ],
+    "lab": "O que isso muda na sua carteira",
+    "pontos": [
+     {
+      "t": "Renda fixa segue forte",
+      "d": "Com a Selic parada em 13,75%, os pós-fixados continuam rendendo bem."
+     },
+     {
+      "t": "Proteção contra a inflação",
+      "d": "Títulos do Tesouro atrelados ao IPCA pagam perto de 7% ao ano além da inflação."
+     },
+     {
+      "t": "Bolsa em alta na semana",
+      "d": "Bom momento para conferir se a parte em ações está no tamanho certo."
+     }
+    ],
+    "box": {
+     "k": "Próximo passo",
+     "v": "Revisão da carteira para 2027",
+     "s": "20 minutos na próxima semana"
+    },
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 (Ibovespa, câmbio, IPCA-15, NTN-B e projeções da XP) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
+   }
   },
-  "mensagens": [
-    {
-      "id": "carteira",
-      "texto": "Olá{, nome}! Tudo bem?\n\nPassando para te atualizar antes do Natal. A semana é mais curta e o mercado está de olho em duas coisas: a inflação americana (PCE) e a prévia da nossa inflação, o IPCA-15 de dezembro — a XP projeta alta de 0,72% no mês, o que levaria a inflação em 12 meses para perto de 5,1%.\n\nO Ibovespa fechou a semana praticamente estável, aos 165 mil pontos, e o dólar caiu para cerca de R$ 5,66. Os juros futuros seguem altos, com a Selic em 13,75% ao ano.\n\nNa prática, para a sua carteira: juros altos e inflação subindo reforçam o valor de ter uma parte protegida da inflação e taxas boas travadas para os próximos anos.\n\nQue tal 20 minutos nesta semana para revisarmos a sua carteira e já deixarmos 2027 encaminhado?",
-      "img": {
-        "eyebrow": "Acompanhamento de carteira",
-        "sup": "Semana de Natal no mercado",
-        "titulo": "Inflação no radar e juros altos: o que isso muda na sua carteira",
-        "cards": [
-          {
-            "k": "Selic",
-            "v": "13,75%",
-            "s": "ao ano"
-          },
-          {
-            "k": "IPCA-15 de dezembro",
-            "v": "0,72%",
-            "s": "projeção XP · 12 meses perto de 5,1%",
-            "dest": true
-          },
-          {
-            "k": "Ibovespa",
-            "v": "165.061",
-            "s": "estável na semana (-0,1%)"
-          }
-        ],
-        "lab": "O que isso muda na sua carteira",
-        "pontos": [
-          {
-            "t": "Inflação subindo",
-            "d": "Títulos atrelados ao IPCA protegem o poder de compra, com juro real perto de 7% ao ano nas NTN-Bs."
-          },
-          {
-            "t": "Juros altos",
-            "d": "Bom momento para travar taxas longas em prefixados e inflação."
-          },
-          {
-            "t": "Bolsa de lado",
-            "d": "Ibovespa estável na semana; disciplina e diversificação seguem valendo."
-          }
-        ],
-        "box": {
-          "k": "Próximo passo",
-          "v": "Revisão da carteira para 2027",
-          "s": "20 minutos nesta semana"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 (Ibovespa, câmbio, NTN-B e projeção do IPCA-15) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
-      }
+  {
+   "id": "boasvindas",
+   "texto": "Olá{, nome}! Seja muito bem-vindo(a) à Rico. Fico muito feliz em ter você comigo.\n\nA partir de agora eu acompanho a sua carteira de perto e te mando, sem complicação, o que for importante do mercado.\n\nPara você já chegar por dentro: a Selic está em 13,75% ao ano e os títulos do Tesouro atrelados à inflação pagam perto de 7% ao ano além do IPCA. É um cenário em que dá para fazer o dinheiro trabalhar bem, escolhendo com cuidado o prazo e o tipo de cada investimento.\n\nNos próximos dias te envio uma proposta de carteira pensada para os seus objetivos. Qualquer dúvida, é só me chamar por aqui!",
+   "img": {
+    "eyebrow": "Boas-vindas",
+    "sup": "Seja bem-vindo(a) à Rico",
+    "titulo": "Seu dinheiro trabalhando, com acompanhamento de perto",
+    "cards": [
+     {
+      "k": "Selic",
+      "v": "13,75%",
+      "s": "ao ano"
+     },
+     {
+      "k": "Tesouro IPCA (NTN-B 2029)",
+      "v": "IPCA + 6,92%",
+      "s": "ao ano",
+      "dest": true
+     },
+     {
+      "k": "Dólar",
+      "v": "R$ 5,65",
+      "s": "-0,13% no dia"
+     }
+    ],
+    "lab": "Como vamos trabalhar juntos",
+    "pontos": [
+     {
+      "t": "Conversa sobre objetivos",
+      "d": "Entender prazos, metas e como você encara o risco."
+     },
+     {
+      "t": "Carteira sob medida",
+      "d": "Renda fixa, fundos, FIIs, ações e dólar na dose do seu perfil."
+     },
+     {
+      "t": "Acompanhamento",
+      "d": "Atualizações do mercado e revisões periódicas da carteira."
+     }
+    ],
+    "box": {
+     "k": "Próximo passo",
+     "v": "Proposta de carteira para você",
+     "s": "enviada nos próximos dias"
     },
-    {
-      "id": "boasvindas",
-      "texto": "Olá{, nome}! Seja muito bem-vindo(a) à Rico — fico muito feliz em ter você comigo.\n\nA partir de agora eu acompanho a sua carteira de perto e te mando, sem complicação, o que for importante do mercado.\n\nPara você já chegar por dentro: a Selic está em 13,75% ao ano e os títulos de inflação (NTN-B) pagam perto de 7% acima do IPCA. É um cenário em que dá para fazer o dinheiro trabalhar bem e com segurança — escolhendo bem o prazo e o tipo de cada investimento.\n\nNos próximos dias te envio uma proposta de carteira pensada para os seus objetivos. Qualquer dúvida, é só me chamar por aqui!",
-      "img": {
-        "eyebrow": "Boas-vindas",
-        "sup": "Seja bem-vindo(a) à Rico",
-        "titulo": "Seu dinheiro trabalhando, com acompanhamento de perto",
-        "cards": [
-          {
-            "k": "Selic",
-            "v": "13,75%",
-            "s": "ao ano"
-          },
-          {
-            "k": "Juro real na NTN-B",
-            "v": "~7%",
-            "s": "acima da inflação (B29 a 6,99%)",
-            "dest": true
-          },
-          {
-            "k": "Dólar",
-            "v": "R$ 5,66",
-            "s": "-0,3% no dia"
-          }
-        ],
-        "lab": "Como vamos trabalhar juntos",
-        "pontos": [
-          {
-            "t": "Conversa sobre objetivos",
-            "d": "Entender prazos, metas e como você encara o risco."
-          },
-          {
-            "t": "Carteira sob medida",
-            "d": "Renda fixa, fundos, FIIs, ações e dólar na dose do seu perfil."
-          },
-          {
-            "t": "Acompanhamento",
-            "d": "Atualizações do mercado e revisões periódicas da carteira."
-          }
-        ],
-        "box": {
-          "k": "Próximo passo",
-          "v": "Proposta de carteira para você",
-          "s": "enviada nos próximos dias"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 · taxas de mercado variam diariamente · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
-      }
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 · taxas de mercado variam diariamente · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade."
+   }
+  },
+  {
+   "id": "fundos",
+   "texto": "Olá{, nome}! A inflação fechou o ano em 5,08% pela prévia do IBGE, acima do teto da meta, e a XP projeta 5,5% para 2027. Dinheiro parado em fundo que rende pouco perde poder de compra sem a gente perceber.\n\nEnquanto isso, o título do Tesouro para 2035 paga IPCA + 7,40% ao ano. Um fundo bem escolhido consegue aproveitar essas taxas, mas a diferença entre um fundo e outro é grande, principalmente por causa da taxa de administração.\n\nVocê tem fundos hoje, aqui ou em outro banco? Me conta quais que eu comparo com o que temos disponível.",
+   "img": {
+    "eyebrow": "Fundos de investimento",
+    "sup": "Inflação acima do teto da meta",
+    "titulo": "O seu fundo está ganhando da inflação?",
+    "cards": [
+     {
+      "k": "IPCA-15 em 12 meses",
+      "v": "5,08%",
+      "s": "acima do teto da meta"
+     },
+     {
+      "k": "NTN-B 2035",
+      "v": "IPCA + 7,40%",
+      "s": "ao ano",
+      "dest": true
+     },
+     {
+      "k": "Selic",
+      "v": "13,75%",
+      "s": "ao ano"
+     }
+    ],
+    "lab": "O que isso significa",
+    "pontos": [
+     {
+      "t": "Rendimento real é o que conta",
+      "d": "Se o fundo rende menos que a inflação, o seu dinheiro compra menos a cada ano."
+     },
+     {
+      "t": "Fundo não é tudo igual",
+      "d": "Taxa de administração e estratégia mudam muito o resultado."
+     },
+     {
+      "t": "Taxas altas",
+      "d": "Fundos atrelados à inflação aproveitam o juro real de hoje, com oscilação no caminho."
+     }
+    ],
+    "box": {
+     "k": "E os seus fundos?",
+     "v": "Me conta quais você tem",
+     "s": "eu comparo com o que temos disponível"
     },
-    {
-      "id": "fundos",
-      "texto": "Olá{, nome}! Os títulos de inflação de longo prazo estão pagando IPCA + 7,4% ao ano, um juro real dos mais altos do mundo, e a XP projeta a inflação subindo para perto de 5,1% em 12 meses.\n\nNesse cenário, um fundo bem escolhido (inflação, crédito privado ou debêntures incentivadas, isentas de IR) rende bem acima da poupança e de muito CDB de banco. Mas a diferença entre um fundo e outro é grande.\n\nVocê tem fundos hoje? Me conta quais que eu comparo com o que temos disponível.",
-      "img": {
-        "eyebrow": "Fundos de investimento",
-        "sup": "Juro real alto e inflação subindo",
-        "titulo": "IPCA + 7,4% ao ano no título de longo prazo",
-        "cards": [
-          {
-            "k": "NTN-B 2035",
-            "v": "IPCA + 7,42%",
-            "s": "juro real de longo prazo",
-            "dest": true
-          },
-          {
-            "k": "IPCA-15 de dezembro",
-            "v": "0,72%",
-            "s": "projeção XP · 12 meses perto de 5,1%"
-          },
-          {
-            "k": "Selic",
-            "v": "13,75%",
-            "s": "ao ano"
-          }
-        ],
-        "lab": "O que isso significa",
-        "pontos": [
-          {
-            "t": "Proteção contra a inflação",
-            "d": "Fundos atrelados ao IPCA travam esse juro real alto."
-          },
-          {
-            "t": "Fundo não é tudo igual",
-            "d": "Taxa de administração e estratégia mudam muito o resultado."
-          },
-          {
-            "t": "Isenção de IR",
-            "d": "Fundos de debêntures incentivadas são isentos para pessoa física."
-          }
-        ],
-        "box": {
-          "k": "E os seus fundos?",
-          "v": "Me conta quais você tem",
-          "s": "eu comparo com o que temos disponível"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 (NTN-B no fechamento de 18/12 e projeção do IPCA-15) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros. Isenção de IR conforme regras vigentes."
-      }
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 (IPCA-15, NTN-B e projeção de inflação da XP) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
+   }
+  },
+  {
+   "id": "fiis",
+   "texto": "Olá{, nome}! Os fundos imobiliários reagiram: o IFIX, índice do setor, subiu 1,85% só na quarta-feira e fechou a semana do Natal com alta de 4,56%, depois de três semanas de queda.\n\nMas não foi igual para todos: no mesmo dia teve fundo subindo 10% e fundo caindo 4%. Por isso vale olhar um por um, para saber quais ainda têm espaço e quais só acompanharam a onda.\n\nVocê tem fundos imobiliários hoje? Me conta quais que eu te digo como cada um está nesse cenário.",
+   "img": {
+    "eyebrow": "Fundos imobiliários",
+    "sup": "Depois de três semanas de queda",
+    "titulo": "Fundos imobiliários sobem 4,56% na semana do Natal",
+    "cards": [
+     {
+      "k": "IFIX na semana",
+      "v": "+4,56%",
+      "s": "3.627 pontos",
+      "dest": true
+     },
+     {
+      "k": "Fundos de shoppings",
+      "v": "+2,28%",
+      "s": "na quarta-feira (23)"
+     },
+     {
+      "k": "Fundos de recebíveis",
+      "v": "+1,86%",
+      "s": "na quarta-feira (23)"
+     }
+    ],
+    "lab": "O que isso significa para quem tem FII",
+    "pontos": [
+     {
+      "t": "Juros futuros ajudaram",
+      "d": "Quando os juros futuros caem, as cotas dos fundos tendem a subir."
+     },
+     {
+      "t": "Cada fundo é um caso",
+      "d": "No mesmo dia, MFII11 subiu 10,0% e TEPP11 caiu 4,3%."
+     },
+     {
+      "t": "Hora de revisar",
+      "d": "Ver quais fundos ainda fazem sentido depois da alta."
+     }
+    ],
+    "box": {
+     "k": "E os seus FIIs?",
+     "v": "Me conta quais você tem",
+     "s": "eu te digo como cada um está nesse cenário"
     },
-    {
-      "id": "fiis",
-      "texto": "Olá{, nome}! O IFIX, índice dos fundos imobiliários, caiu de novo na semana passada (-1,08%): já são três semanas seguidas de queda, puxadas pelos fundos de recebíveis depois da nova tributação de CRIs e LCIs.\n\nPara quem tem FII, a cota balança, mas a XP avalia que o impacto deve ser limitado e que a queda abriu oportunidades nos fundos de qualidade, principalmente os ligados à inflação.\n\nVocê tem fundos imobiliários hoje? Me conta quais que eu te digo como cada um está nesse cenário.",
-      "img": {
-        "eyebrow": "Fundos imobiliários",
-        "sup": "Cenário difícil para os FIIs",
-        "titulo": "IFIX em queda pela 3ª semana seguida",
-        "cards": [
-          {
-            "k": "IFIX na semana",
-            "v": "-1,08%",
-            "s": "3ª semana de queda · 3.468 pts",
-            "dest": true
-          },
-          {
-            "k": "Fundos de recebíveis",
-            "v": "-1,00%",
-            "s": "nova tributação de CRI e LCI"
-          },
-          {
-            "k": "Compras de imóveis em 2026",
-            "v": "R$ 32,2 bi",
-            "s": "recorde · galpões em falta"
-          }
-        ],
-        "lab": "O que isso significa para quem tem FII",
-        "pontos": [
-          {
-            "t": "A cota balança, a renda continua",
-            "d": "Nos bons fundos, o rendimento mensal segue caindo na conta, isento de IR."
-          },
-          {
-            "t": "Impacto limitado",
-            "d": "Para a XP, o estoque atual foi preservado e o efeito da tributação deve ser gradual."
-          },
-          {
-            "t": "Oportunidade",
-            "d": "A queda abriu desconto nos fundos de qualidade, sobretudo os ligados à inflação."
-          }
-        ],
-        "box": {
-          "k": "E os seus FIIs?",
-          "v": "Me conta quais você tem",
-          "s": "eu te digo como cada um está nesse cenário"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 (IFIX e segmentos na semana encerrada em 18/12; compras de imóveis via InfoMoney) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
-      }
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 (IFIX, segmentos e destaques de 23/12; alta da semana pelo clipping de FIIs) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
+   }
+  },
+  {
+   "id": "acoes",
+   "texto": "Olá{, nome}! A PRIO anunciou R$ 1,15 bilhão em dividendos, cerca de R$ 1,46 por ação. Recebe quem tiver a ação antes de 4 de janeiro, com pagamento previsto para o dia 21.\n\nE a semana mostrou de novo como a escolha pesa: a bolsa subiu 1,2%, mas a Vamos subiu 10,5% e o Assaí caiu 10,3%.\n\nVocê tem ações hoje? Me fala quais que eu te mostro como estão, se têm dividendo para receber e o que o Research da XP pensa de cada uma.",
+   "img": {
+    "eyebrow": "Ações e bolsa",
+    "sup": "Dividendos na virada do ano",
+    "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos",
+    "cards": [
+     {
+      "k": "PRIO (PRIO3)",
+      "v": "R$ 1,46",
+      "s": "por ação · retorno de 2,6%",
+      "dest": true
+     },
+     {
+      "k": "Vamos (VAMO3)",
+      "v": "+10,5%",
+      "s": "na semana, após anunciar JCP"
+     },
+     {
+      "k": "Assaí (ASAI3)",
+      "v": "-10,3%",
+      "s": "na semana"
+     }
+    ],
+    "lab": "O que isso significa",
+    "pontos": [
+     {
+      "t": "Datas do dividendo",
+      "d": "Ações sem direito a partir de 4 de janeiro; pagamento previsto para 21 de janeiro."
+     },
+     {
+      "t": "A escolha pesa",
+      "d": "Na mesma semana em que o Ibovespa subiu 1,2%, umas dispararam e outras caíram."
+     },
+     {
+      "t": "Olhe além do dividendo",
+      "d": "No dia em que a ação perde o direito, o preço costuma descontar o valor pago."
+     }
+    ],
+    "box": {
+     "k": "E as suas ações?",
+     "v": "Me fala quais você tem",
+     "s": "te mostro como estão e a visão da XP"
     },
-    {
-      "id": "acoes",
-      "texto": "Olá{, nome}! O Ibovespa terminou a semana parado nos 165 mil pontos (-0,1%), mas por dentro foi bem diferente: Assaí subiu 15,9% e MRV caiu 7,7% na mesma semana.\n\nOu seja, o que faz diferença não é o índice, é quais empresas você tem. A XP, por exemplo, reforçou PRIO como a ação preferida para 2027.\n\nVocê tem ações hoje? Me fala quais que eu te mostro como estão e o que o Research da XP pensa de cada uma.",
-      "img": {
-        "eyebrow": "Ações e bolsa",
-        "sup": "Mesmo índice, resultados opostos",
-        "titulo": "Bolsa parada, ações em direções opostas",
-        "cards": [
-          {
-            "k": "Ibovespa na semana",
-            "v": "-0,1%",
-            "s": "165.061 pontos"
-          },
-          {
-            "k": "Assaí (ASAI3)",
-            "v": "+15,9%",
-            "s": "JCP e aumento de capital",
-            "dest": true
-          },
-          {
-            "k": "MRV (MRVE3)",
-            "v": "-7,7%",
-            "s": "ritmo de desalavancagem"
-          }
-        ],
-        "lab": "O que isso significa",
-        "pontos": [
-          {
-            "t": "A escolha pesa",
-            "d": "No mesmo índice, umas ações sobem forte e outras caem."
-          },
-          {
-            "t": "Visão da XP para 2027",
-            "d": "PRIO é a ação preferida da casa (preço-alvo de R$ 76); TOTVS com potencial estimado de 34%."
-          },
-          {
-            "t": "Revisão",
-            "d": "Vale olhar cada ação da carteira à luz do cenário."
-          }
-        ],
-        "box": {
-          "k": "E as suas ações?",
-          "v": "Me fala quais você tem",
-          "s": "te mostro como estão e a visão da XP"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 (Ibovespa e destaques da semana; relatórios de PRIO e TOTVS do Research XP) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros. Preços-alvo são estimativas."
-      }
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 (Ibovespa, destaques da semana e relatório de PRIO do Research XP) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros."
+   }
+  },
+  {
+   "id": "dolar",
+   "texto": "Olá{, nome}! O dólar está em R$ 5,65 e o real se valorizou 0,5% na semana. Lá fora, os juros americanos de 10 anos passaram de 5% ao ano, em dólar.\n\nOu seja: dá para ter uma parte do patrimônio em moeda forte e ainda receber um rendimento alto para o padrão americano. Eu recomendo ter perto de 15% do patrimônio dolarizado, para proteger o que você construiu quando o real perde valor.\n\nHoje você tem alguma coisa em dólar? Se quiser, separo 20 minutos na próxima semana para te mostrar como chegar nos 15%, sem complicação.",
+   "img": {
+    "eyebrow": "Dólar e proteção",
+    "sup": "Juros americanos acima de 5% ao ano",
+    "titulo": "Você tem 15% do patrimônio em dólar?",
+    "cards": [
+     {
+      "k": "Dólar",
+      "v": "R$ 5,65",
+      "s": "real +0,5% na semana"
+     },
+     {
+      "k": "Juros dos EUA, 10 anos",
+      "v": "5,02%",
+      "s": "ao ano, em dólar"
+     },
+     {
+      "k": "Sugestão",
+      "v": "15%",
+      "s": "do patrimônio dolarizado",
+      "dest": true
+     }
+    ],
+    "lab": "Por que ter uma parte em dólar",
+    "pontos": [
+     {
+      "t": "Proteção",
+      "d": "Quando o real perde valor, a parte em dólar segura o patrimônio."
+     },
+     {
+      "t": "Rendimento em moeda forte",
+      "d": "Títulos americanos de 10 anos pagam perto de 5% ao ano."
+     },
+     {
+      "t": "Diversificação",
+      "d": "Parte do dinheiro deixa de depender só do que acontece no Brasil."
+     }
+    ],
+    "box": {
+     "k": "E você?",
+     "v": "Quanto do seu patrimônio está em dólar?",
+     "s": "20 minutos para montar a sua parte em 15%"
     },
-    {
-      "id": "dolar",
-      "texto": "Olá{, nome}! O dólar caiu para R$ 5,66: o real se valorizou 1,4% só na semana passada.\n\nÉ justamente com o dólar mais barato que faz sentido montar a parte internacional da carteira. Eu recomendo ter perto de 15% do patrimônio em dólar, para proteger o patrimônio quando o real perde valor.\n\nHoje você tem algo dolarizado? Se quiser, separo 20 minutos para te mostrar como chegar nos 15%, sem abrir conta fora do Brasil.",
-      "img": {
-        "eyebrow": "Dólar e proteção",
-        "sup": "Real mais forte, dólar mais barato",
-        "titulo": "Dólar a R$ 5,66: hora de ter 15% em dólar",
-        "cards": [
-          {
-            "k": "Dólar hoje",
-            "v": "R$ 5,66",
-            "s": "real +1,4% na semana"
-          },
-          {
-            "k": "Bolsas americanas",
-            "v": "em alta",
-            "s": "puxadas pela tecnologia"
-          },
-          {
-            "k": "Sugestão",
-            "v": "15%",
-            "s": "do patrimônio dolarizado",
-            "dest": true
-          }
-        ],
-        "lab": "Por que ter uma parte em dólar",
-        "pontos": [
-          {
-            "t": "Proteção",
-            "d": "Quando o real perde valor, a parte em dólar segura o patrimônio."
-          },
-          {
-            "t": "Dólar mais barato",
-            "d": "Comprar com o real forte reduz o custo de entrada."
-          },
-          {
-            "t": "Simples",
-            "d": "Fundos e ativos internacionais aqui pela Rico, sem abrir conta lá fora."
-          }
-        ],
-        "box": {
-          "k": "E você?",
-          "v": "Quanto do seu patrimônio está em dólar?",
-          "s": "20 minutos para montar a sua parte em 15%"
-        },
-        "rodape": "Fonte: Morning Call XP de 21/12/2026 (câmbio e mercados globais) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros. Investimentos no exterior têm risco cambial."
-      }
-    }
-  ]
+    "rodape": "Fonte: Morning Call XP de 24/12/2026 (câmbio e mercados globais) · material informativo, não constitui recomendação, oferta ou promessa de rentabilidade · rentabilidade passada não garante resultados futuros · investimentos no exterior têm risco cambial."
+   }
+  }
+ ]
 }

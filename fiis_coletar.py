@@ -89,7 +89,8 @@ NEWS_TOP = 200   # FIIs mais negociados com notícias pré-coletadas (o Hub busc
 # listas genéricas ("e mais 23 empresas pagam dividendos") só entram se faltar notícia do próprio ativo
 LISTA = re.compile(r'mais (?:\d+|uma|duas|três|quatro|cinco|outras?) (?:empresas|ações|companhias)|quem paga|datas? de corte'
                    r'|agenda d[eo]s? dividendos|carteiras? recomendadas?|day trade|swing trade|análise técnica', re.I)
-# nos temas (juros, dólar...), estes veículos vêm primeiro
+FRACOS = re.compile(r'Traders Union|PR Newswire|TradingView|Invezz|FP Markets|ThinkMarkets|MarketScreener|Mix Vale|Cointribune|TIKR', re.I)
+# nos temas (juros, dólar...) e nas ações americanas, estes veículos vêm primeiro
 VEICULOS = re.compile(r'infomoney|valor|money times|exame|estad[ãa]o|e-investidor|g1|cnn|bloomberg|reuters|investing|uol|folha|o globo'
                       r'|agência brasil|agência ibge|seu dinheiro|forbes|veja|investnews|bom dia mercado|broadcast|cnbc|isto|bora investir', re.I)
 
@@ -109,6 +110,8 @@ def noticias_de(t, busca=None, n=8):
         fonte = (it.findtext('source') or '').strip()
         if fonte and tit.endswith(' - ' + fonte):
             tit = tit[: -len(fonte) - 3]
+        if FRACOS.search(fonte):
+            continue
         em = it.findtext('pubDate') or ''
         try:
             em = datetime.strptime(em[:25].strip(), '%a, %d %b %Y %H:%M:%S').strftime('%Y-%m-%d')
@@ -117,18 +120,18 @@ def noticias_de(t, busca=None, n=8):
         itens.append({'tit': tit, 'fonte': fonte, 'link': it.findtext('link') or '', 'em': em})
     itens.sort(key=lambda x: x['em'], reverse=True)
     mes = (datetime.now(BRT) - timedelta(days=30)).strftime('%Y-%m-%d')
-    if t.startswith('#'):
+    if busca:
         itens.sort(key=lambda x: 0 if VEICULOS.search(x['fonte']) else 1)
     else:
         itens.sort(key=lambda x: (2 if x['em'] < mes else 1 if LISTA.search(x['tit']) else 0))
     return t, sorted(itens[:n], key=lambda x: x['em'], reverse=True)
 
 
-def noticias_velhas(arq, precisa=None):
-    """Passou de 6 horas, ou ainda não tem a chave `precisa`."""
+def noticias_velhas(arq, versao=None):
+    """Passou de 6 horas, ou foi coletado com outra versão das buscas."""
     try:
         d = json.load(open(arq, encoding='utf-8')) if arq and os.path.exists(arq) else {}
-        if precisa and precisa not in d.get('n', {}):
+        if versao and d.get('v') != versao:
             return True
         em = d.get('em')
         return not em or datetime.now(BRT) - datetime.fromisoformat(em) > timedelta(hours=6)
@@ -136,7 +139,7 @@ def noticias_velhas(arq, precisa=None):
         return True
 
 
-def coletar_noticias(tickers, saida, anterior, buscas=None):
+def coletar_noticias(tickers, saida, anterior, buscas=None, versao=None):
     """Grava {ticker: [manchetes]}; o que falhar fica com as do arquivo anterior.
     buscas: {chave: consulta} para temas ("#juros") e ações de fora, que não se acham pelo ticker."""
     buscas = buscas or {}
@@ -154,7 +157,7 @@ def coletar_noticias(tickers, saida, anterior, buscas=None):
                 out[t] = ant[t]
             elif t.startswith('#'):
                 out[t] = []   # tema sem resposta: só tenta de novo na próxima coleta
-    json.dump({'em': datetime.now(BRT).isoformat(timespec='seconds'), 'n': out}, open(saida, 'w', encoding='utf-8'),
+    json.dump({'em': datetime.now(BRT).isoformat(timespec='seconds'), 'v': versao, 'n': out}, open(saida, 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
     print('%s: notícias de %d ativos' % (os.path.basename(saida), len(out)))
 

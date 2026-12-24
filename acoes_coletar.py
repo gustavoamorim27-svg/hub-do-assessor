@@ -21,6 +21,7 @@ LIQ_MIN = 300000   # R$/dia (média de 2 meses)
 
 # Notícias dos Gráficos: o que mexe com cada ativo (o Hub casa o tema com o setor da empresa) e as ações
 # americanas da lista. Ficam em acoes_noticias.json, junto com as dos tickers; tema começa com "#".
+VERSAO = 2   # mude ao mexer nas buscas: força uma coleta nova
 BUSCAS = {
     '#juros': '(Selic OR Copom OR "juros futuros" OR IPCA) when:6d',
     '#cambio': '("dólar hoje" OR "dólar fecha" OR "dólar sobe" OR "dólar cai") when:5d',
@@ -78,9 +79,9 @@ def main():
             if datetime.now(BRT) - datetime.fromisoformat(em) < timedelta(hours=6) and len(ant.get('acoes') or []) > 100:
                 json.dump(ant, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
                 print('acoes.json recente (%s): mantido' % em)
-                if noticias_velhas(sys.argv[2] if len(sys.argv) > 2 else None, '#juros'):
+                if noticias_velhas(sys.argv[2] if len(sys.argv) > 2 else None, VERSAO):
                     coletar_noticias([x['t'] for x in ant['acoes'][:150]], os.path.join(AQUI, 'acoes_noticias.json'),
-                                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS)
+                                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS, VERSAO)
                 return
         except Exception:  # noqa: BLE001
             pass
@@ -105,7 +106,7 @@ def main():
     json.dump(out, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('acoes.json: %d ações, %d com dados do Yahoo' % (len(lista), sum(1 for a in lista if a.get('nome'))))
     coletar_noticias([a['t'] for a in lista[:150]], os.path.join(AQUI, 'acoes_noticias.json'),
-                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS)
+                     sys.argv[2] if len(sys.argv) > 2 else None, BUSCAS, VERSAO)
 
 
 if __name__ == '__main__':
